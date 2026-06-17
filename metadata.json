@@ -1,0 +1,6 @@
+{
+  "name": "Toyro",
+  "description": "Smart Toys for Smart Kids - Premium eCommerce for toys, educational products, and kids activity kits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
